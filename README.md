@@ -1,11 +1,11 @@
-# is-axios-safe 
+# is-my-axios-safe 
 
 A simple bash script to detect compromised `axios` npm packages from the March 2026 supply chain attack on your local machine. See https://socket.dev/blog/axios-npm-package-compromised for an ongoing writeup.
 
 In March 2026, malicious versions of axios ([1.14.1](https://www.npmjs.com/package/axios/v/1.14.1) and [0.30.4](https://www.npmjs.com/package/axios/v/0.30.4)) were published to npm containing a postinstall script that installed a Remote Access Trojan (RAT) dropper via a hidden dependency (`plain-crypto-js`). 
 This script checks your projects and system for signs of the compromise.
 
-**WARNING**: vibe-coded and only tested on macOS. You probably want to go with something more comprehensive if you're doing this for your company.
+**WARNING**: only tested on macOS, would appreciate help testing on other OSes.
 
 ## What it checks
 
